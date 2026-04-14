@@ -1,0 +1,28 @@
+rsid,gene,clinvar_significance,gnomad_af,consensus_call,acmg_classification,clinical_action
+rs41293455,BRCA1,Pathogenic,6e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs28897762,BRCA2,Pathogenic,0.00012,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs1799950,BRCA1,Uncertain significance,0.00045,Benign Consensus,Uncertain Significance (Class 3),Further studies needed
+rs144848,BRCA2,Uncertain significance,0.008,Benign Consensus,Uncertain Significance (Class 3),Further studies needed
+rs121913102,EGFR,Pathogenic,3e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121913529,KRAS,Pathogenic,2e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs1057519999,EGFR,Pathogenic,1e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121913530,KRAS,Pathogenic,1.5e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121913543,NRAS,Pathogenic,8e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121913424,APC,Pathogenic,1e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs1801155,APC,Likely pathogenic,2e-05,Conflicting Evidence,Likely Pathogenic (Class 4),Consider clinical action
+rs1801160,MLH1,Pathogenic,5e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121912651,TP53,Pathogenic,1e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121912651,TP53,Pathogenic,1.2e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs28934578,TP53,Pathogenic,8e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121912998,MYBPC3,Pathogenic,4e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs730880045,MYH7,Pathogenic,3e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs121912989,TNNT2,Pathogenic,6e-06,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs113993960,CFTR,Pathogenic,0.013,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs75527207,CFTR,Pathogenic,0.0002,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs1801131,MTHFR,Uncertain significance,0.3,Benign Consensus,Likely Benign (Class 2),No clinical action indicated
+rs1801133,MTHFR,Uncertain significance,0.35,Benign Consensus,Likely Benign (Class 2),No clinical action indicated
+rs429358,APOE,Risk factor,0.15,Benign Consensus,Likely Benign (Class 2),No clinical action indicated
+rs7412,APOE,Risk factor,0.08,Benign Consensus,Likely Benign (Class 2),No clinical action indicated
+rs34637584,LRRK2,Pathogenic,3e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs80356818,BRCA1,Pathogenic,4e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required
+rs80359065,BRCA2,Pathogenic,5e-05,Pathogenic Consensus,Pathogenic (Class 5),Immediate clinical action required

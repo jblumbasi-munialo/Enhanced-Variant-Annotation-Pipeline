@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""
+Enhanced Variant Annotation Pipeline
+Run this script to reproduce the analysis
+"""
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+print("="*60)
+print("Enhanced Variant Annotation Pipeline")
+print("="*60)
+
+# Load data
+df = pd.read_csv('data/enhanced_annotated_variants.csv')
+
+print(f"\n📊 Dataset Summary:")
+print(f"   Total variants: {len(df)}")
+print(f"   Genes: {df['gene'].nunique()}")
+print(f"   Pathogenic: {(df['acmg_classification'] == 'Pathogenic (Class 5)').sum()}")
+
+print(f"\n🏆 Top Pathogenic Variants:")
+pathogenic = df[df['acmg_classification'] == 'Pathogenic (Class 5)']
+print(pathogenic[['rsid', 'gene', 'consensus_call']].head(10).to_string(index=False))
